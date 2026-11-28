@@ -1,0 +1,6 @@
+{
+  "name": "OmniConvert - Conversor de Arquivos Online",
+  "description": "Converta rapidamente vídeos, áudios, imagens e documentos online. Sem limites diários, rápido e 100% no seu navegador com privacidade total.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
